@@ -1,7 +1,7 @@
 <div align="center"> 
   
 <p align="center">
-  <img src="assets/GOLAZO26_Banner.png" alt="GOLAZO26" width="500">
+  <img src="assets/GOLAZO26_Banner.png" alt="GOLAZO26" width="750">
 </p>
 
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=14&pause=2000&color=002395&center=true&vCenter=true&multiline=true&height=60&width=750&lines=%22Sometimes+in+the+life+I%27m+too+competitive%2C+you+know%2C;it%27s+good+to+be+competitif...%22+-+Kylian+Mbappe)
