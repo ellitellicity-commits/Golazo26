@@ -1,4 +1,8 @@
-<div align="center">
+<div align="center"> 
+  
+<p align="center">
+  <img src="assets/GOLAZO26_Banner.png" alt="GOLAZO26" width="600">
+</p>
 
 # GOLAZO26 (World Cup 2026 Analytics Ecosystem)
 
